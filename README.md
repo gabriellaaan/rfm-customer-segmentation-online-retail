@@ -2,6 +2,8 @@
 
 Segmentasi pelanggan pada dataset **Online Retail II** menggunakan *Exploratory Data Analysis* (EDA) dan analisis **Recency, Frequency, Monetary (RFM)** dengan Python.
 
+[![Open UK in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gabriellaaan/rfm-customer-segmentation-online-retail/blob/main/notebooks/RFM_UK_OnlineRetail_II.ipynb) [![Open Germany in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gabriellaaan/rfm-customer-segmentation-online-retail/blob/main/notebooks/RFM_Germany_OnlineRetail_II.ipynb)
+
 ## Isi Repositori
 
 ```
@@ -9,7 +11,6 @@ Segmentasi pelanggan pada dataset **Online Retail II** menggunakan *Exploratory 
 ├── notebooks/
 │   ├── RFM_UK_OnlineRetail_II.ipynb        # Analisis pelanggan United Kingdom
 │   └── RFM_Germany_OnlineRetail_II.ipynb   # Analisis pelanggan Germany
-├── data/                                    # Letakkan dataset di sini (tidak ikut di-commit)
 ├── requirements.txt
 └── README.md
 ```
@@ -29,7 +30,7 @@ Notebook membaca file `online_retail_II.xlsx` yang memiliki dua sheet:
 
 Kolom: `Invoice`, `StockCode`, `Description`, `Quantity`, `InvoiceDate`, `UnitPrice`, `CustomerID`, `Country`.
 
-> Dataset **tidak disertakan** di repo ini. Unduh sendiri lalu simpan sebagai `data/online_retail_II.xlsx`.
+> Dataset **tidak disertakan** di repo ini.
 
 ## Alur Analisis
 
@@ -84,13 +85,21 @@ Jumlah pelanggan per segmen:
 git clone https://github.com/gabriellaaan/rfm-customer-segmentation-online-retail.git
 cd rfm-customer-segmentation-online-retail
 pip install -r requirements.txt
-# taruh online_retail_II.xlsx di folder data/
 jupyter notebook
 ```
-Lalu ubah `DATA_PATH` di sel pemuatan data menjadi `'../data/online_retail_II.xlsx'` dan hapus sel `drive.mount`.
+Lalu ubah `DATA_PATH` di sel pemuatan data menjadi lokasi `online_retail_II.xlsx` di komputer Anda dan hapus sel `drive.mount`.
 
-**Google Colab**: upload notebook ke Colab, letakkan `online_retail_II.xlsx` di Google Drive, lalu sesuaikan `DATA_PATH` dengan lokasi file di Drive Anda.
+**Google Colab**: klik badge di atas (UK atau Germany), atau buka notebook lewat tautan:
+- UK: https://colab.research.google.com/github/gabriellaaan/rfm-customer-segmentation-online-retail/blob/main/notebooks/RFM_UK_OnlineRetail_II.ipynb
+- Germany: https://colab.research.google.com/github/gabriellaaan/rfm-customer-segmentation-online-retail/blob/main/notebooks/RFM_Germany_OnlineRetail_II.ipynb
+
+Letakkan `online_retail_II.xlsx` di Google Drive, lalu sesuaikan `DATA_PATH` dengan lokasi file di Drive Anda sebelum menjalankan sel-selnya.
 
 ## Penulis
 
 Gabriella Mustika Anugraheni, Raditio Ananto Hargiyanto
+S1 Sains Data, Universitas Logistik dan Bisnis Internasional (ULBI)
+
+## Lisensi
+
+Tambahkan lisensi pilihan Anda (mis. MIT).
