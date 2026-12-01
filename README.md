@@ -94,8 +94,3 @@ Lalu ubah `DATA_PATH` di sel pemuatan data menjadi `'../data/online_retail_II.xl
 ## Penulis
 
 Gabriella Mustika Anugraheni, Raditio Ananto Hargiyanto
-S1 Sains Data, Universitas Logistik dan Bisnis Internasional (ULBI)
-
-## Lisensi
-
-Tambahkan lisensi pilihan Anda (mis. MIT).
